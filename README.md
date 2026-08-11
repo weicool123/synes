@@ -24,7 +24,7 @@ React 19、TypeScript、Vite、Supabase、Cloudflare R2、ffmpeg.wasm、ComfyUI�
 前置条件：Node.js 20+ 和 npm。
 
 ```bash
-git clone <your-fork-or-repository-url>
+git clone https://github.com/weicool123/synes.git
 cd synes
 npm install
 cp .env.example .env.local
