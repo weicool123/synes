@@ -6,7 +6,7 @@ Synes AutoDrama 是一个面向 AI 漫剧和短剧创作的全自动并发生成
 
 One-click, fully automated parallel generation for AI motion comics and short dramas, with both local ComfyUI workflows and cloud API providers. This repository contains the React frontend and Supabase Edge Functions.
 
-[在线体验](https://www.synes.org/) · [快速开始](#快速开始) · [安全说明](SECURITY.md)
+[在线体验](https://www.synes.org/) · [English Overview](#english-overview) · [快速开始](#快速开始) · [安全说明](SECURITY.md)
 
 ## 实际运行界面
 
@@ -40,6 +40,44 @@ One-click, fully automated parallel generation for AI motion comics and short dr
 ### 剪辑时间线
 
 ![视频剪辑与音频时间线](docs/screenshots/06-timeline-editor.jpg)
+
+## English Overview
+
+**Synes AutoDrama** is a browser-based production workspace for generating AI motion comics and short dramas from a script. It coordinates script analysis, character and location design, storyboards, video generation, voice production, audio post-processing, timeline editing, and export in one workflow.
+
+### Why Synes AutoDrama
+
+- **One-click automation:** run a project and automatically fill in missing characters, locations, storyboards, and video assets.
+- **Parallel generation:** process independent creative tasks concurrently instead of waiting for every shot sequentially.
+- **ComfyUI + API support:** use local ComfyUI workflows, Google Gemini / Veo, or OpenAI-compatible API providers in the same project.
+- **Motion comics and live-action shorts:** switch between anime, cinematic, photorealistic, 3D, watercolor, and other visual styles.
+- **End-to-end workspace:** move from script breakdown to generated assets, voice, editing, and final export without switching tools.
+- **Local-first with optional cloud sync:** keep project data in IndexedDB and optionally sync through Supabase and Cloudflare R2.
+
+### Typical Workflow
+
+1. Create a motion-comic or short-drama project and paste in your script.
+2. Choose a local ComfyUI workflow or cloud API provider for text, image, and video generation.
+3. Configure the models, visual style, aspect ratio, and automation options.
+4. Run **One-click Automation** to generate all missing assets in parallel.
+5. Review or refine characters, locations, storyboards, prompts, and voice tracks.
+6. Arrange the generated clips on the timeline and export the finished video.
+
+### Quick Start
+
+Requirements: Node.js 20+ and npm.
+
+```bash
+git clone https://github.com/weicool123/synes-autodrama.git
+cd synes-autodrama
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `.env.local` before starting the app. Configure AI providers from the in-app settings page. Never place service-role keys, payment secrets, or storage secrets in `VITE_*` variables.
+
+This repository currently includes the React frontend and Supabase Edge Functions. A reproducible database migration baseline is not included yet, so a complete cloud deployment requires your own Supabase schema, Row Level Security policies, storage configuration, and provider credentials.
 
 ## 功能
 
