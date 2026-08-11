@@ -1,8 +1,8 @@
 {
-  "name": "synes-studio",
+  "name": "synes-autodrama",
   "private": true,
   "version": "1.0.0",
-  "description": "An AI-assisted short-film and video production workstation.",
+  "description": "One-click parallel AI motion-comic and short-drama generator with ComfyUI and API providers.",
   "license": "MIT",
   "type": "module",
   "engines": {

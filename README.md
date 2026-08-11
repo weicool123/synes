@@ -1,15 +1,17 @@
-# Synes（通感）
+# Synes AutoDrama（通感自动剧场）
 
-> Make thoughts visible.
+> 一键全自动并发生成漫剧与短剧 · ComfyUI + API 双兼容
 
-Synes 是一个面向 AI 短剧和视频创作的浏览器工作台。它把剧本分析、角色与场景设定、分镜、视频、配音、音频后期和时间线剪辑放在同一个界面中。
+Synes AutoDrama 是一个面向 AI 漫剧和短剧创作的全自动并发生成工作台。它能从剧本出发，统一调度角色、场景、分镜、视频、配音、音频后期和剪辑任务，并同时兼容本地 ComfyUI 工作流与云端 API Provider。
 
-This repository contains the React frontend and Supabase Edge Functions. It is suitable for local development and self-hosting; production deployment requires your own Supabase schema, Row Level Security policies, storage and provider credentials.
+One-click, fully automated parallel generation for AI motion comics and short dramas, with both local ComfyUI workflows and cloud API providers. This repository contains the React frontend and Supabase Edge Functions.
 
 ## 功能
 
+- 一键自动执行项目，并发补全所有缺失的角色、场景、分镜和视频资源
+- 同时面向 AI 漫剧与真人/电影感短剧制作
+- 同时兼容本地 ComfyUI、Google Gemini / Veo 和 OpenAI 兼容 API
 - 用 AI 拆分剧本、提取角色和地点，生成分镜素材
-- 支持 Google Gemini / Veo、OpenAI 兼容网关和本地 ComfyUI
 - 角色与场景参考图、素材库、时间线与批量导出
 - 字幕提取、声音克隆、逐句配音和 ffmpeg.wasm 混音
 - IndexedDB 本地数据，可选 Supabase 同步与 Cloudflare R2 对象存储
@@ -24,8 +26,8 @@ React 19、TypeScript、Vite、Supabase、Cloudflare R2、ffmpeg.wasm、ComfyUI�
 前置条件：Node.js 20+ 和 npm。
 
 ```bash
-git clone https://github.com/weicool123/synes.git
-cd synes
+git clone https://github.com/weicool123/synes-autodrama.git
+cd synes-autodrama
 npm install
 cp .env.example .env.local
 ```
@@ -47,11 +49,11 @@ npm run dev
 
 ## 基本使用流程
 
-1. 注册或登录，在首页创建项目。
-2. 粘贴剧本，选择文本、图像和视频 Provider。
-3. 执行剧本分析，检查生成的角色、场景和镜头。
-4. 生成或导入角色/地点参考图，再生成分镜和视频。
-5. 在音频工作台制作配音，最后在剪辑器中排布并导出。
+1. 注册或登录，在首页创建漫剧或短剧项目。
+2. 粘贴剧本，选择本地 ComfyUI 或 API 作为文本、图像和视频 Provider。
+3. 在项目配置中选择「一键自动化」，系统会并发生成所有缺失资源。
+4. 必要时手动检查或调整角色、场景、分镜和配音。
+5. 在剪辑器中调整时间线并导出成片。
 
 AI 任务会产生第三方费用。批量生成前请先用单个镜头验证 Provider、模型和计费设置。
 
@@ -106,4 +108,4 @@ utils/               凭据选择与中英文翻译
 
 ## 许可证
 
-[MIT](LICENSE) © Synes contributors
+[MIT](LICENSE) © Synes AutoDrama contributors

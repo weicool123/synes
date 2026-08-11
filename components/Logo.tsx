@@ -22,7 +22,7 @@ const Logo: React.FC<LogoProps> = ({ size = 'medium', showSlogan = false, classN
   const highlightClass = "font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-pink-500";
   const mutedClass = "font-bold text-gray-500 dark:text-gray-400";
 
-  // Synes always highlighted, '通感' highlighted only in ZH
+  // Keep the Synes brand while making the AutoDrama product clear.
   const enStyle = highlightClass; 
   const zhStyle = language === 'zh' ? highlightClass : mutedClass;
 
@@ -73,18 +73,18 @@ const Logo: React.FC<LogoProps> = ({ size = 'medium', showSlogan = false, classN
       {/* Text Branding */}
       <div className="flex flex-col justify-center leading-none">
         <div className="flex items-baseline gap-2 transition-all duration-300">
-          {/* Primary: Synes (Left, Big) - ALWAYS Highlighted */}
+          {/* Primary brand */}
           <h1 className={`tracking-tight transition-colors duration-300 ${current.text} ${enStyle}`}>
             Synes
           </h1>
-          {/* Secondary: Chinese (Right, Small) - Highlighted if ZH */}
+          {/* Product name */}
           <span className={`transition-colors duration-300 ${size === 'small' ? 'text-xs' : 'text-sm'} ${zhStyle}`}>
-            通感
+            AutoDrama
           </span>
         </div>
         {showSlogan && (
           <p className={`text-gray-500 dark:text-gray-400 font-medium tracking-wide mt-0.5 ${current.sub}`}>
-            {language === 'zh' ? '让思想可见' : 'Make thoughts visible'}
+            {language === 'zh' ? '通感自动剧场 · 一键并发生成漫剧/短剧' : 'One-click parallel comic & short-drama generation'}
           </p>
         )}
       </div>

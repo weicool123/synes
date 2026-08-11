@@ -1,6 +1,6 @@
 {
-  "name": "Synes（通感）",
-  "description": "Make thoughts visible. An AI-assisted short-film and video production workstation.",
+  "name": "Synes AutoDrama（通感自动剧场）",
+  "description": "One-click parallel AI motion-comic and short-drama generation with ComfyUI and API providers.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }

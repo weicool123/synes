@@ -1,6 +1,6 @@
-# Contributing to Synes
+# Contributing to Synes AutoDrama
 
-感谢你愿意改进 Synes。
+感谢你愿意改进 Synes AutoDrama。
 
 ## 开发流程
 
