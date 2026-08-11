@@ -6,6 +6,41 @@ Synes AutoDrama 是一个面向 AI 漫剧和短剧创作的全自动并发生成
 
 One-click, fully automated parallel generation for AI motion comics and short dramas, with both local ComfyUI workflows and cloud API providers. This repository contains the React frontend and Supabase Edge Functions.
 
+[在线体验](https://www.synes.org/) · [快速开始](#快速开始) · [安全说明](SECURITY.md)
+
+## 实际运行界面
+
+以下截图来自 [synes.org](https://www.synes.org/) 实际运行环境。
+
+### 项目首页
+
+![Synes AutoDrama 项目首页](docs/screenshots/00-dashboard.jpg)
+
+### 新建项目与多引擎选择
+
+![新建漫剧或短剧项目](docs/screenshots/01-new-project.jpg)
+
+### 模型配置与一键自动化
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/02-model-configuration.jpg" alt="剧本、绘图和视频模型配置" /></td>
+    <td width="50%"><img src="docs/screenshots/03-one-click-automation.jpg" alt="一键自动并发生成资源" /></td>
+  </tr>
+  <tr>
+    <td align="center">独立选择剧本、绘图与视频模型</td>
+    <td align="center">自动生成分镜、角色与视频</td>
+  </tr>
+</table>
+
+### 生成资产库
+
+![AI 漫剧分镜资产库](docs/screenshots/05-asset-library.jpg)
+
+### 剪辑时间线
+
+![视频剪辑与音频时间线](docs/screenshots/06-timeline-editor.jpg)
+
 ## 功能
 
 - 一键自动执行项目，并发补全所有缺失的角色、场景、分镜和视频资源
